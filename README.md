@@ -77,7 +77,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 - **[2.1. Auditing Folders And Files](https://gist.github.com/arrianmunsod/0fa0d96282a861c0695ec4d5603b80b4)**
 <br>
 
-## Microsoft Office and MS 365
+## Microsoft Office and Microsoft 365
 
 - **[1. Microsoft Word - Automated Image Resizing Based on Table Cell Dimensions](https://github.com/arrianmunsod/microsoft-word-auto-resize-image)**
 - **[2. Microsoft Excel Automation – Resize Images to Match Cell Size](https://github.com/arrianmunsod/microsoft-excel-auto-resize-image)**

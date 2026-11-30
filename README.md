@@ -57,7 +57,9 @@
 *
 ## Note
 
-This GitHub profile serves as my personal portfolio and knowledge repository, featuring projects, technical documentation, tutorials, study notes, references, and learning resources. It also serves as a personal reviewer and refresher for skills, concepts, and technologies I work with and continue to explore.
+This GitHub profile serves as my personal portfolio and knowledge repository, showcasing my projects, technical documentation, tutorials, study notes, references, and learning resources. It also serves as a personal reviewer and refresher for the skills, concepts, and technologies I work with and continue to explore.
+
+Additionally, this profile provides an overview of my professional background and qualifications, including my IT certifications, employment history, completed trainings, certificates, and other relevant professional credentials.
 <br>
 *
 

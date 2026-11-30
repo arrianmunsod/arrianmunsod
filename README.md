@@ -55,9 +55,9 @@
 ![Static Badge](https://img.shields.io/badge/Distributed%20Resource%20Scheduler-blue)
 <br>
 *
-## AI-Assisted Development
+## Note
 
-I leverage AI tools to assist with code generation, research, troubleshooting, and technical documentation. All AI-assisted work is reviewed, tested, and refined before publication.
+This GitHub profile serves as my personal portfolio and knowledge repository, featuring projects, technical documentation, tutorials, study notes, references, and learning resources. It also serves as a personal reviewer and refresher for skills, concepts, and technologies I work with and continue to explore.
 <br>
 *
 

@@ -123,7 +123,6 @@ Additionally, this profile provides an overview of my professional background an
 
 | 🎓 Degree | 🏫 Institution | 📅 Year |
 |:--|:--|:--|
-| **154 Semester Hours focused on System Administration, Cloud Computing, Networking in lower and upper baccalaureate** | American Council on Education (ACE) | 2021 – 2025 |
 | **Bachelor of Science in Information Technology** | University of the East - Manila | 2006 – 2010 |
 
 </div><br>

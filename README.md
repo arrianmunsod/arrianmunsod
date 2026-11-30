@@ -5,7 +5,7 @@
 **arrianmunsod879@gmail.com** <br>
 **www.linkedin.com/in/arrianmunsod** <br>
 <br>
-## 💻 Tech Stack / Skills:
+## Tech Stack / Skills:
 
 ![Static Badge](https://img.shields.io/badge/Windows%20Server-red) 
 ![Static Badge](https://img.shields.io/badge/PowerShell-red)
@@ -61,7 +61,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 <br>
 *
 
-## 🅿️ PowerShell Scripts / Projects
+## PowerShell Scripts / Projects
 
 ### 1. Miscellaneous
 - **[1.1. POWERSHELL CHEAT SHEET 💢 ❗](https://gist.github.com/arrianmunsod/fb31bd300ca4e1e48e04cb1f7b144de0)**
@@ -71,13 +71,13 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 
 <br>
 
-## 📁 Windows Server Projects and Labs
+## Windows Server Projects and Labs
 
 ### 2. Group Policy
 - **[2.1. Auditing Folders And Files](https://gist.github.com/arrianmunsod/0fa0d96282a861c0695ec4d5603b80b4)**
 <br>
 
-## 📗📘 Microsoft Office and MS 365
+## Microsoft Office and MS 365
 
 - **[1. Microsoft Word - Automated Image Resizing Based on Table Cell Dimensions](https://github.com/arrianmunsod/microsoft-word-auto-resize-image)**
 - **[2. Microsoft Excel Automation – Resize Images to Match Cell Size](https://github.com/arrianmunsod/microsoft-excel-auto-resize-image)**
@@ -85,23 +85,23 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 - **[4. Microsoft Word - Picture Insertion Automation](https://github.com/arrianmunsod/Microsoft-Word-Automated-Picture-Insertion)**
 <br>
 
-## 👨🏽‍💻 Linux Projects, Labs, Tutorials
+## Linux Projects, Labs, Tutorials
 
 ### 1. Miscellaneous
 - **[1.1. LINUX CHEAT SHEET 💢 ❗](https://gist.github.com/arrianmunsod/cc032a1f97d186f4a3c9b45aa2e4eae5)**
 <br>
 
-## 📑 Tutorials
+## Tutorials
 
 - **[Reveal WiFi Passwords saved on your Windows 10/11 machine](https://gist.github.com/arrianmunsod/22b966ad1b4dfe38c8e27942f70702d9)**
 <br>
 
-## 📟 Miscellaneous
+## Miscellaneous
 
 - **[HG8145V5 Default Username and Password](https://gist.github.com/arrianmunsod/b23246c0cfdb38e9ab34ad4df96859b9)**
 <br>
 
-## 🧑‍💼 Work History  
+## Work History  
 
 ## Professional Experience
 
@@ -114,7 +114,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 
 <br>
 
-## 🎓 Education  
+## Education  
 
 <div align="center">
 
@@ -125,7 +125,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 
 </div><br>
 
-<h2 align="left">🧠 Completed certification curriculum (exam not pursued):</h2>
+<h2 align="left">Completed certification curriculum (exam not pursued):</h2>
 
 <div align="left">
   <table>
@@ -229,7 +229,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 </div>
 * <br>
 
-## 🔍 Verify My Credentials
+## Verify My Credentials
 **Verify my complete list of credentials at:** <br>
 **www.credly.com/users/arrianmunsod**<br>
 **and** <br>
@@ -240,7 +240,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 - **Certificates of Completion**
 <br>
 
-## 📑 Download or view my employment documents 
+## Download or view my employment documents 
 - **[Resumé](https://github.com/arrianmunsod/employment-documents)**
 - **[Certificates / Certifications](https://github.com/arrianmunsod/employment-documents)** 
 - **[Transcript of Records](https://github.com/arrianmunsod/employment-documents)**
@@ -249,7 +249,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 - **[Character References](https://github.com/arrianmunsod/employment-documents)** 
 <br>
 
-## 📚 eBooks 
+## eBooks 
 
 - **[CompTIA A+](https://drive.google.com/drive/folders/1wBQyq4eWN0glUdT8D5I9EWfjiOO42RGb?usp=sharing)**
 - **[CompTIA Network+](https://drive.google.com/drive/folders/1wBQyq4eWN0glUdT8D5I9EWfjiOO42RGb?usp=sharing)** 
@@ -260,7 +260,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 - **[MCSA Windows Server](https://drive.google.com/drive/folders/1wBQyq4eWN0glUdT8D5I9EWfjiOO42RGb?usp=sharing)**
 <br>
 
-## 💿 Installer
+## Installer
 - **[MS Office 2024](https://drive.google.com/drive/folders/1cTiJh9B_YipY2GoNYhGXDpKMfi4vqOM1?usp=sharing)**
 - **[Adobe Acrobat Pro](https://drive.google.com/drive/folders/1cTiJh9B_YipY2GoNYhGXDpKMfi4vqOM1?usp=sharing)**
 - **[AutoCAD 2026](https://drive.google.com/drive/folders/1cTiJh9B_YipY2GoNYhGXDpKMfi4vqOM1?usp=sharing)**

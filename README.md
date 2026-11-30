@@ -101,6 +101,7 @@ Additionally, this profile provides an overview of my professional background an
 ## Miscellaneous
 
 - **[HG8145V5 Default Username and Password](https://gist.github.com/arrianmunsod/b23246c0cfdb38e9ab34ad4df96859b9)**
+- **[Links]()**
 <br>
 
 ## Work History  

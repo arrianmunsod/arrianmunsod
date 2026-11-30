@@ -119,13 +119,11 @@ Additionally, this profile provides an overview of my professional background an
 
 ## Education  
 
-<div align="center">
-
 | 🎓 Degree | 🏫 Institution | 📅 Year |
 |:--|:--|:--|
 | **Bachelor of Science in Information Technology** | University of the East - Manila | 2006 – 2010 |
 
-</div><br>
+<br>
 
 <h2 align="left">Completed certification curriculum (exam not pursued):</h2>
 

@@ -1,4 +1,4 @@
-# 🐈 Arrian Munsod
+# Arrian Munsod 🐈
 
 ### System Administrator <br>
 **0954 2600 336 (Globe / Gcash)** <br>
@@ -153,7 +153,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 </div>
 * <br>
 
-<h2 align="left">🧠 Other Self-paced Learning</h2>
+<h2 align="left">Other Self-paced Learning</h2>
 
 <div align="left">
   <table>
@@ -177,7 +177,7 @@ This GitHub profile serves as my personal portfolio and knowledge repository, fe
 </div>
 * <br>
 
-<h2 align="left">🧠 Certifications (certification exam passed)</h2>
+<h2 align="left">Certifications (certification exam passed)</h2>
 
 <div align="left">
   <table>

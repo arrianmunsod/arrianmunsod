@@ -81,7 +81,7 @@ Additionally, this profile provides an overview of my professional background an
 
 ## Microsoft Office and Microsoft 365
 
-- **[1. Microsoft Word - Automated Image Resizing Based on Table Cell Dimensions](https://github.com/arrianmunsod/microsoft-word-auto-resize-image)**
+- **[1. Microsoft Word - Automatic Image Resizing in Tables](https://github.com/arrianmunsod/microsoft-word-auto-resize-image)**
 - **[2. Microsoft Excel Automation – Resize Images to Match Cell Size](https://github.com/arrianmunsod/microsoft-excel-auto-resize-image)**
 - **[3. Excel to Word Auto-Fill Automation](https://github.com/arrianmunsod/ExcelToWordAutoFillAutomation)**
 - **[4. Microsoft Word - Picture Insertion Automation](https://github.com/arrianmunsod/Microsoft-Word-Automated-Picture-Insertion)**

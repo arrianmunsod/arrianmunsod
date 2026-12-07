@@ -68,8 +68,8 @@ Additionally, this profile provides an overview of my professional background an
 ### 1. Miscellaneous
 - **[1.1. POWERSHELL CHEAT SHEET 💢 ❗](https://gist.github.com/arrianmunsod/fb31bd300ca4e1e48e04cb1f7b144de0)**
 - **[1.2. Connecting PowerShell to a Remote Machine](https://gist.github.com/arrianmunsod/3c5b10840feb24e767c57e73be632eef)**
-- **[1.3. Block All EXE Files in Folder and Subfolders Using Windows Firewall](https://github.com/arrianmunsod/block-all-exe-in-a-folder-using-windows-firewall)**
-- **[1.4. Block Microsoft Office, Adobe, Autodesk services via Using Windows Firewall](https://github.com/arrianmunsod/block-exe-ms-autocad-adobe)**
+- **[1.3. Block All EXE Files in Folder and Subfolders using Windows Firewall](https://github.com/arrianmunsod/block-all-exe-in-a-folder-using-windows-firewall)**
+- **[1.4. Block Microsoft Office, Adobe, Autodesk services networking using Windows Firewall](https://github.com/arrianmunsod/block-exe-ms-autocad-adobe)**
 
 <br>
 

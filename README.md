@@ -99,6 +99,7 @@ Additionally, this profile provides an overview of my professional background an
 
 ## Miscellaneous
 
+- **[Adobe Photoshop - Save For Web, Replace Original Script]**(https://github.com/arrianmunsod/photoshop-save-for-web-replace-original)
 - **[HG8145V5 Default Username and Password](https://gist.github.com/arrianmunsod/b23246c0cfdb38e9ab34ad4df96859b9)**
 - **[eBook and Installer Links](https://gist.github.com/arrianmunsod/6b09f649c12f6156197b693239200213)**
 <br>

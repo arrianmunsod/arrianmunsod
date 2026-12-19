@@ -94,6 +94,7 @@ Additionally, this profile provides an overview of my professional background an
 
 ## Python
 - **[1.1. How to convert a Python app into .exe](https://gist.github.com/arrianmunsod/3c3035c8f52b96b71931023beaf33e51)**
+- **[1.2. Windows Monitor Switcher](https://github.com/arrianmunsod/windows-monitor-switcher/tree/main)**
 <br>
 
 ## Tutorials

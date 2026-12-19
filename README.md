@@ -92,6 +92,10 @@ Additionally, this profile provides an overview of my professional background an
 - **[1.1. LINUX CHEAT SHEET 💢 ❗](https://gist.github.com/arrianmunsod/cc032a1f97d186f4a3c9b45aa2e4eae5)**
 <br>
 
+## Python
+- **[1.1. How to convert a Python app into .exe](https://gist.github.com/arrianmunsod/3c3035c8f52b96b71931023beaf33e51)**
+<br>
+
 ## Tutorials
 
 - **[Reveal WiFi Passwords saved on your Windows 10/11 machine](https://gist.github.com/arrianmunsod/22b966ad1b4dfe38c8e27942f70702d9)**

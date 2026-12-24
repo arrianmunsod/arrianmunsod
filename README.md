@@ -72,6 +72,10 @@ Additionally, this profile provides an overview of my professional background an
 - **[1.4. Block Microsoft Office, Adobe, Autodesk services using Windows Firewall](https://github.com/arrianmunsod/block-exe-ms-autocad-adobe)**
 - **[1.5. Wallpaper Toggle](https://github.com/arrianmunsod/wallpaper-toggle)**
 
+1.5
+
+- **[Main Monitor Easy Switcher](https://github.com/arrianmunsod/main-monitor-easy-switcher)**
+
 <br>
 
 ## Windows Server Projects and Labs

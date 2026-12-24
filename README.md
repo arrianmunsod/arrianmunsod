@@ -70,6 +70,7 @@ Additionally, this profile provides an overview of my professional background an
 - **[1.2. Connecting PowerShell to a Remote Machine](https://gist.github.com/arrianmunsod/3c5b10840feb24e767c57e73be632eef)**
 - **[1.3. Block All EXE Files in Folder and Subfolders using Windows Firewall](https://github.com/arrianmunsod/block-all-exe-in-a-folder-using-windows-firewall)**
 - **[1.4. Block Microsoft Office, Adobe, Autodesk services using Windows Firewall](https://github.com/arrianmunsod/block-exe-ms-autocad-adobe)**
+- **[1.5. Wallpaper Toggle](https://github.com/arrianmunsod/wallpaper-toggle)**
 
 <br>
 
